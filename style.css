@@ -452,7 +452,7 @@ h2 {
 
 /* ---------- Quote band ---------- */
 .quote-band {
-  padding: 8px 0 0;
+  padding: 8px 0 76px;
 }
 .quote-band blockquote {
   margin: 0;
@@ -921,6 +921,7 @@ h2 {
   .meta-chips, .cta-row { justify-content: center; }
   .author-line span::before { display: none; }
   .section { padding: 62px 0; }
+  .quote-band { padding-bottom: 52px; }
   .resources { padding-top: 68px; padding-bottom: 72px; }
 }
 
