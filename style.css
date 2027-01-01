@@ -974,3 +974,8 @@ h2 {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* 독자 자료실 출처: 좁은 화면에서도 문단을 세로로 표시 */
+#resources aside.notice { display: block; overflow-wrap: anywhere; }
+#resources aside.notice p { margin: 0 0 12px; }
+#resources aside.notice p:last-child { margin-bottom: 0; }
