@@ -108,7 +108,7 @@
       // 정식 자료가 모두 들어온 상태
       if (noticeTextEl) {
         noticeTextEl.innerHTML = '독자 자료실이 열렸습니다 — <strong>요청문 ' + pTotal +
-          '개(원클릭 복사)</strong>와 <strong>참고자료 ' + rTotal + '건 링크</strong>를 이곳에서 바로 쓸 수 있습니다.';
+          '개(원클릭 복사)</strong>와 <strong>참고자료 ' + rTotal + '건</strong>를 이곳에서 바로 쓸 수 있습니다.';
       }
       if (noticeSubEl) noticeSubEl.hidden = true;
     } else if (previews > 0) {
