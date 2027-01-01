@@ -979,3 +979,8 @@ h2 {
 #resources aside.notice { display: block; overflow-wrap: anywhere; }
 #resources aside.notice p { margin: 0 0 12px; }
 #resources aside.notice p:last-child { margin-bottom: 0; }
+
+@media (max-width: 560px) {
+  .header-inner .brand { min-width: 0; flex: 1; }
+  .header-inner .brand-name { overflow: hidden; text-overflow: ellipsis; }
+}
